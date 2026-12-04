@@ -1,0 +1,3247 @@
+{
+  "build": 27146853,
+  "levels": [
+    {
+      "id": "surface",
+      "name": "Surface",
+      "bounds": [
+        30.0,
+        135.0,
+        1394.8,
+        842.88
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "Cave",
+      "bounds": [
+        30.0,
+        1016.0,
+        353.94,
+        406.23
+      ]
+    }
+  ],
+  "types": {
+    "ancient-stone": [
+      "Ancient stone",
+      "Ancient stones"
+    ],
+    "chain-anchor": [
+      "Chain anchor",
+      "Chain anchors"
+    ],
+    "chest": [
+      "Chest",
+      "Chests"
+    ],
+    "coin-pile": [
+      "Coin pile",
+      "Coin piles"
+    ],
+    "collectable": [
+      "Collectable",
+      "Collectables"
+    ],
+    "elevator": [
+      "Elevator",
+      "Elevators"
+    ],
+    "field": [
+      "Field",
+      "Fields"
+    ],
+    "potion": [
+      "Finish potion",
+      "Finish potion"
+    ],
+    "fountain": [
+      "Fountain",
+      "Fountains"
+    ],
+    "gate": [
+      "Gate",
+      "Gates"
+    ],
+    "key": [
+      "Key pillar",
+      "Key pillars"
+    ],
+    "landmark": [
+      "Landmark",
+      "Landmarks"
+    ],
+    "portal": [
+      "Portal",
+      "Portals"
+    ],
+    "propeller-box": [
+      "Propeller box",
+      "Propeller boxes"
+    ],
+    "robot": [
+      "Robot",
+      "Robots"
+    ],
+    "sell-point": [
+      "Sell point",
+      "Sell points"
+    ],
+    "grenade-launcher-target": [
+      "Target",
+      "Targets"
+    ],
+    "zone": [
+      "Zone",
+      "Zones"
+    ]
+  },
+  "entities": [
+    {
+      "id": "zone-skylight-field",
+      "type": "zone",
+      "name": "Skylight Field",
+      "level": "surface"
+    },
+    {
+      "id": "zone-the-clearing",
+      "type": "zone",
+      "name": "The Clearing",
+      "level": "surface"
+    },
+    {
+      "id": "zone-terraced-hills",
+      "type": "zone",
+      "name": "Terraced Hills",
+      "level": "surface"
+    },
+    {
+      "id": "zone-cave",
+      "type": "zone",
+      "name": "Cave",
+      "level": "cave"
+    },
+    {
+      "id": "zone-the-maze",
+      "type": "zone",
+      "name": "The Maze",
+      "level": "surface"
+    },
+    {
+      "id": "zone-the-mesas",
+      "type": "zone",
+      "name": "The Mesas",
+      "level": "surface"
+    },
+    {
+      "id": "zone-the-great-gate",
+      "type": "zone",
+      "name": "The Great Gate",
+      "level": "surface"
+    },
+    {
+      "id": "zone-barn",
+      "type": "zone",
+      "name": "Barn",
+      "level": "surface"
+    },
+    {
+      "id": "zone-hidden-pass",
+      "type": "zone",
+      "name": "Hidden Pass",
+      "level": "surface"
+    },
+    {
+      "id": "field-134668",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-the-maze",
+      "level": "surface",
+      "number": 1,
+      "carrots": 35000,
+      "reward": "+5% Movement Speed",
+      "mandrakes": 1,
+      "explosives": 2,
+      "coordinates": {
+        "x": 284.2,
+        "z": 282.0
+      }
+    },
+    {
+      "id": "field-134525",
+      "type": "field",
+      "name": "Field 2",
+      "zone": "zone-the-maze",
+      "level": "surface",
+      "number": 2,
+      "carrots": 22000,
+      "reward": "Propeller",
+      "mandrakes": 0,
+      "explosives": 2,
+      "coordinates": {
+        "x": 227.2,
+        "z": 306.9
+      }
+    },
+    {
+      "id": "field-134528",
+      "type": "field",
+      "name": "Field 3",
+      "zone": "zone-the-maze",
+      "level": "surface",
+      "number": 3,
+      "carrots": 46000,
+      "reward": "+5% Harvest Speed",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 337.4,
+        "z": 352.6
+      }
+    },
+    {
+      "id": "field-134503",
+      "type": "field",
+      "name": "Field 4",
+      "zone": "zone-the-maze",
+      "level": "surface",
+      "number": 4,
+      "carrots": 35500,
+      "reward": "+2.5% Income",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 190.5,
+        "z": 366.4
+      }
+    },
+    {
+      "id": "field-134565",
+      "type": "field",
+      "name": "Field 5",
+      "zone": "zone-the-maze",
+      "level": "surface",
+      "number": 5,
+      "carrots": 34000,
+      "reward": "Key",
+      "mandrakes": 1,
+      "explosives": 2,
+      "coordinates": {
+        "x": 268.1,
+        "z": 365.3
+      },
+      "sections": 2
+    },
+    {
+      "id": "field-134662",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-skylight-field",
+      "level": "surface",
+      "number": 1,
+      "carrots": 200,
+      "reward": "Key",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 70.7,
+        "z": 249.9
+      }
+    },
+    {
+      "id": "field-134420",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-the-mesas",
+      "level": "surface",
+      "number": 1,
+      "carrots": 24500,
+      "reward": "+2.5% Income",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 207.2,
+        "z": 82.8
+      }
+    },
+    {
+      "id": "field-134665",
+      "type": "field",
+      "name": "Field 2",
+      "zone": "zone-the-mesas",
+      "level": "surface",
+      "number": 2,
+      "carrots": 21000,
+      "reward": "Propeller",
+      "mandrakes": 0,
+      "explosives": 2,
+      "coordinates": {
+        "x": 273.9,
+        "z": 88.8
+      }
+    },
+    {
+      "id": "field-134449",
+      "type": "field",
+      "name": "Field 3",
+      "zone": "zone-the-mesas",
+      "level": "surface",
+      "number": 3,
+      "carrots": 47000,
+      "reward": "Key",
+      "mandrakes": 1,
+      "explosives": 1,
+      "coordinates": {
+        "x": 333.6,
+        "z": 112.4
+      }
+    },
+    {
+      "id": "field-134615",
+      "type": "field",
+      "name": "Field 4",
+      "zone": "zone-the-mesas",
+      "level": "surface",
+      "number": 4,
+      "carrots": 35000,
+      "reward": "+5% Pull Power",
+      "mandrakes": 1,
+      "explosives": 2,
+      "coordinates": {
+        "x": 310.3,
+        "z": 179.5
+      }
+    },
+    {
+      "id": "field-134431",
+      "type": "field",
+      "name": "Field 5",
+      "zone": "zone-the-mesas",
+      "level": "surface",
+      "number": 5,
+      "carrots": 40000,
+      "reward": "+5% Movement Speed",
+      "mandrakes": 0,
+      "explosives": 2,
+      "coordinates": {
+        "x": 257.6,
+        "z": 225.5
+      }
+    },
+    {
+      "id": "field-134581",
+      "type": "field",
+      "name": "Field 6",
+      "zone": "zone-the-mesas",
+      "level": "surface",
+      "number": 6,
+      "carrots": 10000,
+      "reward": "Propeller",
+      "mandrakes": 0,
+      "explosives": 2,
+      "coordinates": {
+        "x": 250.8,
+        "z": 136.4
+      },
+      "sections": 7
+    },
+    {
+      "id": "field-134627",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 1,
+      "carrots": 5000,
+      "reward": "+5% Movement Speed",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 136.5,
+        "z": 286.5
+      }
+    },
+    {
+      "id": "field-134636",
+      "type": "field",
+      "name": "Field 2",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 2,
+      "carrots": 3500,
+      "reward": "+5% Harvest Speed",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 125.5,
+        "z": 266.7
+      }
+    },
+    {
+      "id": "field-134650",
+      "type": "field",
+      "name": "Field 3",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 3,
+      "carrots": 2500,
+      "reward": "+1% Income",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 107.5,
+        "z": 274.4
+      }
+    },
+    {
+      "id": "field-134443",
+      "type": "field",
+      "name": "Field 4",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 4,
+      "carrots": 11000,
+      "reward": "Key",
+      "mandrakes": 1,
+      "explosives": 0,
+      "coordinates": {
+        "x": 82.6,
+        "z": 295.2
+      }
+    },
+    {
+      "id": "field-134460",
+      "type": "field",
+      "name": "Field 5",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 5,
+      "carrots": 5500,
+      "reward": "+5% Pull Power",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 104.6,
+        "z": 317.1
+      }
+    },
+    {
+      "id": "field-134427",
+      "type": "field",
+      "name": "Field 6",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 6,
+      "carrots": 4000,
+      "reward": "+5% Movement Speed",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 75.5,
+        "z": 321.5
+      }
+    },
+    {
+      "id": "field-134410",
+      "type": "field",
+      "name": "Field 7",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 7,
+      "carrots": 1500,
+      "reward": "+1% Income",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 176.8,
+        "z": 313.2
+      }
+    },
+    {
+      "id": "field-134481",
+      "type": "field",
+      "name": "Field 8",
+      "zone": "zone-the-clearing",
+      "level": "surface",
+      "number": 8,
+      "carrots": 9000,
+      "reward": "+5% Pull Power",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 147.0,
+        "z": 313.6
+      }
+    },
+    {
+      "id": "field-134487",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 1,
+      "carrots": 2000,
+      "reward": "+2.5% Income",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 138.9,
+        "z": 237.4
+      }
+    },
+    {
+      "id": "field-134464",
+      "type": "field",
+      "name": "Field 2",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 2,
+      "carrots": 5000,
+      "reward": "+5% Pull Power",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 112.0,
+        "z": 230.7
+      }
+    },
+    {
+      "id": "field-134677",
+      "type": "field",
+      "name": "Field 3",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 3,
+      "carrots": 3000,
+      "reward": "+10% Movement Speed",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 135.3,
+        "z": 214.9
+      }
+    },
+    {
+      "id": "field-134572",
+      "type": "field",
+      "name": "Field 4",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 4,
+      "carrots": 8000,
+      "reward": "+10% Harvest Speed",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 87.4,
+        "z": 207.0
+      }
+    },
+    {
+      "id": "field-134532",
+      "type": "field",
+      "name": "Field 5",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 5,
+      "carrots": 10000,
+      "reward": "+5% Pull Power",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 101.4,
+        "z": 182.8
+      }
+    },
+    {
+      "id": "field-134553",
+      "type": "field",
+      "name": "Field 6",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 6,
+      "carrots": 9000,
+      "reward": "+5% Pull Power",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 127.2,
+        "z": 128.7
+      }
+    },
+    {
+      "id": "field-134519",
+      "type": "field",
+      "name": "Field 7",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 7,
+      "carrots": 15000,
+      "reward": "Key",
+      "mandrakes": 1,
+      "explosives": 0,
+      "coordinates": {
+        "x": 68.0,
+        "z": 140.3
+      }
+    },
+    {
+      "id": "field-134474",
+      "type": "field",
+      "name": "Field 8",
+      "zone": "zone-terraced-hills",
+      "level": "surface",
+      "number": 8,
+      "carrots": 36500,
+      "reward": "+2.5% Income",
+      "mandrakes": 0,
+      "explosives": 2,
+      "coordinates": {
+        "x": 82.2,
+        "z": 99.5
+      }
+    },
+    {
+      "id": "field-134586",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-the-great-gate",
+      "level": "surface",
+      "number": 1,
+      "carrots": 46000,
+      "reward": "+2.5% Income",
+      "mandrakes": 3,
+      "explosives": 3,
+      "coordinates": {
+        "x": 530.9,
+        "z": 169.0
+      }
+    },
+    {
+      "id": "field-134610",
+      "type": "field",
+      "name": "Field 2",
+      "zone": "zone-the-great-gate",
+      "level": "surface",
+      "number": 2,
+      "carrots": 32000,
+      "reward": "Propeller",
+      "mandrakes": 3,
+      "explosives": 2,
+      "coordinates": {
+        "x": 528.1,
+        "z": 283.9
+      }
+    },
+    {
+      "id": "field-134655",
+      "type": "field",
+      "name": "Field 3",
+      "zone": "zone-the-great-gate",
+      "level": "surface",
+      "number": 3,
+      "carrots": 22500,
+      "reward": "+10% Harvest Speed",
+      "mandrakes": 3,
+      "explosives": 2,
+      "coordinates": {
+        "x": 588.0,
+        "z": 185.3
+      }
+    },
+    {
+      "id": "field-134560",
+      "type": "field",
+      "name": "Field 4",
+      "zone": "zone-the-great-gate",
+      "level": "surface",
+      "number": 4,
+      "carrots": 34000,
+      "reward": "+10% Pull Power",
+      "mandrakes": 3,
+      "explosives": 3,
+      "coordinates": {
+        "x": 483.6,
+        "z": 229.1
+      }
+    },
+    {
+      "id": "field-134660",
+      "type": "field",
+      "name": "Field 5",
+      "zone": "zone-the-great-gate",
+      "level": "surface",
+      "number": 5,
+      "carrots": 20000,
+      "reward": "+10% Movement Speed",
+      "mandrakes": 3,
+      "explosives": 2,
+      "coordinates": {
+        "x": 593.9,
+        "z": 271.8
+      }
+    },
+    {
+      "id": "field-134434",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-hidden-pass",
+      "level": "surface",
+      "number": 1,
+      "carrots": 7777,
+      "reward": "+15% Income",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 165.5,
+        "z": 170.9
+      }
+    },
+    {
+      "id": "chest-1",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 100,
+      "sceneObject": "Chest_08",
+      "coordinates": {
+        "x": 101.4,
+        "y": 34.6,
+        "z": 115.4
+      }
+    },
+    {
+      "id": "chest-2",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 1000,
+      "sceneObject": "Chest_11",
+      "coordinates": {
+        "x": 378.5,
+        "y": 29.9,
+        "z": 229.4
+      }
+    },
+    {
+      "id": "chest-3",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 50,
+      "sceneObject": "Chest_07",
+      "coordinates": {
+        "x": 89.3,
+        "y": 19.9,
+        "z": 239.8
+      }
+    },
+    {
+      "id": "chest-4",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 500,
+      "sceneObject": "Chest_16",
+      "coordinates": {
+        "x": 170.4,
+        "y": 23.3,
+        "z": 150.3
+      }
+    },
+    {
+      "id": "chest-5",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 400,
+      "sceneObject": "Chest_10",
+      "coordinates": {
+        "x": 267.5,
+        "y": 26.6,
+        "z": 351.0
+      }
+    },
+    {
+      "id": "chest-6",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 200,
+      "sceneObject": "Chest_05",
+      "coordinates": {
+        "x": 17.9,
+        "y": 16.0,
+        "z": 307.5
+      }
+    },
+    {
+      "id": "chest-7",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 1000,
+      "sceneObject": "Chest_14",
+      "coordinates": {
+        "x": 591.4,
+        "y": 30.0,
+        "z": 316.8
+      }
+    },
+    {
+      "id": "chest-8",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 100,
+      "sceneObject": "Chest_02",
+      "coordinates": {
+        "x": 170.1,
+        "y": 24.3,
+        "z": 276.7
+      }
+    },
+    {
+      "id": "chest-9",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 500,
+      "sceneObject": "Chest_09",
+      "coordinates": {
+        "x": 284.8,
+        "y": 26.1,
+        "z": 327.4
+      }
+    },
+    {
+      "id": "chest-10",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 150,
+      "sceneObject": "Chest_04",
+      "coordinates": {
+        "x": 19.2,
+        "y": 16.0,
+        "z": 305.3
+      }
+    },
+    {
+      "id": "chest-11",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 250,
+      "sceneObject": "Chest",
+      "coordinates": {
+        "x": -15.1,
+        "y": 50.9,
+        "z": 125.9
+      }
+    },
+    {
+      "id": "chest-12",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 150,
+      "sceneObject": "Chest_06",
+      "coordinates": {
+        "x": 21.6,
+        "y": 16.0,
+        "z": 312.4
+      }
+    },
+    {
+      "id": "chest-13",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 50,
+      "sceneObject": "Chest_01",
+      "coordinates": {
+        "x": 172.5,
+        "y": 25.3,
+        "z": 232.3
+      }
+    },
+    {
+      "id": "chest-14",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 50,
+      "sceneObject": "Chest_03",
+      "coordinates": {
+        "x": 205.7,
+        "y": 28.6,
+        "z": 281.8
+      }
+    },
+    {
+      "id": "chest-15",
+      "type": "chest",
+      "name": "Chest",
+      "level": "surface",
+      "coins": 250,
+      "sceneObject": "Chest_15",
+      "coordinates": {
+        "x": 180.7,
+        "y": 22.9,
+        "z": 182.3
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-11",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_11",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 87.1,
+        "y": 20.6,
+        "z": 207.5
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-4",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_04",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 537.8,
+        "y": 29.5,
+        "z": 150.2
+      }
+    },
+    {
+      "id": "the-mesas-sell-point-4",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_04",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 349.0,
+        "y": 18.5,
+        "z": 154.5
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-5",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_05",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 523.1,
+        "y": 29.3,
+        "z": 152.4
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-8",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_08",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 75.2,
+        "y": 27.0,
+        "z": 147.8
+      }
+    },
+    {
+      "id": "the-clearing-sell-point-4",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_04",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 85.0,
+        "y": 22.3,
+        "z": 298.3
+      }
+    },
+    {
+      "id": "the-maze-sell-point-9",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_09",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 200.9,
+        "y": 24.9,
+        "z": 376.1
+      }
+    },
+    {
+      "id": "the-clearing-sell-point-6",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_06",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 95.3,
+        "y": 24.2,
+        "z": 317.0
+      }
+    },
+    {
+      "id": "the-maze-sell-point-7",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_07",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 285.2,
+        "y": 21.2,
+        "z": 279.2
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-9",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_09",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 116.0,
+        "y": 31.6,
+        "z": 137.4
+      }
+    },
+    {
+      "id": "the-clearing-sell-point-5",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_05",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 130.3,
+        "y": 20.6,
+        "z": 274.9
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-14",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_14",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 134.8,
+        "y": 20.0,
+        "z": 223.0
+      }
+    },
+    {
+      "id": "the-mesas-sell-point-5",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_05",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 268.3,
+        "y": 18.8,
+        "z": 182.3
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-6",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_06",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 599.4,
+        "y": 29.9,
+        "z": 267.7
+      }
+    },
+    {
+      "id": "the-mesas-sell-point",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 333.8,
+        "y": 21.4,
+        "z": 112.0
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-7",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 503.0,
+        "y": 25.9,
+        "z": 233.6
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-12",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_12",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 103.2,
+        "y": 17.5,
+        "z": 230.1
+      }
+    },
+    {
+      "id": "the-mesas-sell-point-2",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_02",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 209.5,
+        "y": 21.5,
+        "z": 78.7
+      }
+    },
+    {
+      "id": "skylight-field-sell-point",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint",
+      "cost": "Free",
+      "zone": "zone-skylight-field",
+      "coordinates": {
+        "x": 78.4,
+        "y": 34.9,
+        "z": 254.4
+      }
+    },
+    {
+      "id": "hidden-pass-sell-point-15",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_15",
+      "cost": "Free",
+      "zone": "zone-hidden-pass",
+      "coordinates": {
+        "x": 160.3,
+        "y": 25.0,
+        "z": 169.3
+      }
+    },
+    {
+      "id": "the-clearing-sell-point-7",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_07",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 159.2,
+        "y": 19.9,
+        "z": 316.3
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-8",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 531.4,
+        "y": 23.4,
+        "z": 275.5
+      }
+    },
+    {
+      "id": "the-mesas-sell-point-1",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_01",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 259.5,
+        "y": 19.1,
+        "z": 219.5
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-13",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_13",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 139.8,
+        "y": 18.2,
+        "z": 235.2
+      }
+    },
+    {
+      "id": "the-mesas-sell-point-3",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_03",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 273.9,
+        "y": 24.7,
+        "z": 90.9
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-3",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_03",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 547.0,
+        "y": 29.4,
+        "z": 172.1
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-7",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_07",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 27.2,
+        "y": 34.2,
+        "z": 84.5
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-6",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_06",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 106.4,
+        "y": 35.1,
+        "z": 99.9
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-1",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_01",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 531.3,
+        "y": 29.9,
+        "z": 178.9
+      }
+    },
+    {
+      "id": "the-maze-sell-point-8",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_08",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 334.2,
+        "y": 20.4,
+        "z": 380.8
+      }
+    },
+    {
+      "id": "terraced-hills-sell-point-10",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_10",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 111.7,
+        "y": 24.0,
+        "z": 172.2
+      }
+    },
+    {
+      "id": "the-great-gate-sell-point-2",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_02",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 514.8,
+        "y": 29.7,
+        "z": 176.9
+      }
+    },
+    {
+      "id": "the-maze-sell-point-6",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "surface",
+      "sceneObject": "SellPoint_06",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 222.9,
+        "y": 20.1,
+        "z": 304.5
+      }
+    },
+    {
+      "id": "terraced-hills-the-mesas-gate",
+      "type": "gate",
+      "name": "Terraced Hills ↔ The Mesas",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 161.1,
+        "y": 35.4,
+        "z": 95.9
+      }
+    },
+    {
+      "id": "skylight-field-barn-gate",
+      "type": "gate",
+      "name": "Skylight Field ↔ Barn",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 93.8,
+        "y": 34.6,
+        "z": 248.8
+      }
+    },
+    {
+      "id": "barn-terraced-hills-gate",
+      "type": "gate",
+      "name": "Barn ↔ Terraced Hills",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 138.1,
+        "y": 17.7,
+        "z": 247.8
+      }
+    },
+    {
+      "id": "barn-the-clearing-gate",
+      "type": "gate",
+      "name": "Barn ↔ The Clearing",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 132.7,
+        "y": 17.3,
+        "z": 251.3
+      }
+    },
+    {
+      "id": "barn-the-mesas-gate",
+      "type": "gate",
+      "name": "Barn ↔ The Mesas",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 213.4,
+        "y": 22.3,
+        "z": 230.3
+      }
+    },
+    {
+      "id": "the-clearing-the-maze-gate",
+      "type": "gate",
+      "name": "The Clearing ↔ The Maze",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 181.0,
+        "y": 18.8,
+        "z": 324.6
+      }
+    },
+    {
+      "id": "the-maze-the-mesas-gate",
+      "type": "gate",
+      "name": "The Maze ↔ The Mesas",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 255.2,
+        "y": 19.6,
+        "z": 249.3
+      }
+    },
+    {
+      "id": "barn-the-maze-gate",
+      "type": "gate",
+      "name": "Barn ↔ The Maze",
+      "level": "surface",
+      "note": "A locked gate requires one key.",
+      "coordinates": {
+        "x": 218.5,
+        "y": 23.0,
+        "z": 252.1
+      }
+    },
+    {
+      "id": "barn-key-pillar",
+      "type": "key",
+      "name": "Key pillar",
+      "level": "surface",
+      "sceneObject": "FieldKeyPillar",
+      "zone": "zone-barn",
+      "coordinates": {
+        "x": 179.4,
+        "y": 24.1,
+        "z": 232.2
+      }
+    },
+    {
+      "id": "terraced-hills-key-pillar",
+      "type": "key",
+      "name": "Key pillar",
+      "level": "surface",
+      "sceneObject": "FieldKeyPillar",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 95.9,
+        "y": 27.4,
+        "z": 152.8
+      }
+    },
+    {
+      "id": "skylight-field-key-pillar",
+      "type": "key",
+      "name": "Key pillar",
+      "level": "surface",
+      "sceneObject": "FieldKeyPillar",
+      "zone": "zone-skylight-field",
+      "coordinates": {
+        "x": 81.6,
+        "y": 35.0,
+        "z": 245.5
+      }
+    },
+    {
+      "id": "the-mesas-key-pillar",
+      "type": "key",
+      "name": "Key pillar",
+      "level": "surface",
+      "sceneObject": "FieldKeyPillar",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 299.3,
+        "y": 24.3,
+        "z": 145.0
+      }
+    },
+    {
+      "id": "the-clearing-key-pillar",
+      "type": "key",
+      "name": "Key pillar",
+      "level": "surface",
+      "sceneObject": "FieldKeyPillar",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 121.1,
+        "y": 23.9,
+        "z": 307.6
+      }
+    },
+    {
+      "id": "the-maze-key-pillar",
+      "type": "key",
+      "name": "Key pillar",
+      "level": "surface",
+      "sceneObject": "FieldKeyPillar_01",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 269.8,
+        "y": 26.6,
+        "z": 357.7
+      }
+    },
+    {
+      "id": "barn-portal",
+      "type": "portal",
+      "name": "Portal",
+      "level": "surface",
+      "destination": "The Great Gate",
+      "note": "Activate all seven stones with one Mandrake each.",
+      "zone": "zone-barn",
+      "coordinates": {
+        "x": 176.2,
+        "y": 25.3,
+        "z": 263.4
+      }
+    },
+    {
+      "id": "the-great-gate-portal",
+      "type": "portal",
+      "name": "Portal",
+      "level": "surface",
+      "destination": "Barn",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 547.1,
+        "y": 31.4,
+        "z": 229.3
+      }
+    },
+    {
+      "id": "barn-cave-elevator-upper",
+      "type": "elevator",
+      "name": "Cave elevator",
+      "level": "surface",
+      "stop": "Upper stop",
+      "coordinates": {
+        "x": 204.5,
+        "y": 27.3,
+        "z": 280.0
+      },
+      "zone": "zone-barn"
+    },
+    {
+      "id": "the-mesas-elevator",
+      "type": "elevator",
+      "name": "Elevator",
+      "level": "surface",
+      "coordinates": {
+        "x": 177.5,
+        "y": 36.9,
+        "z": 91.8
+      },
+      "zone": "zone-the-mesas"
+    },
+    {
+      "id": "the-great-gate-finish-potion",
+      "type": "potion",
+      "name": "Finish potion",
+      "level": "surface",
+      "note": "Ending interaction beyond the final gate.",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 627.0,
+        "y": 36.4,
+        "z": 228.1
+      }
+    },
+    {
+      "id": "Target_OnWall_26",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_26",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 609.8,
+        "y": 37.0,
+        "z": 300.8
+      },
+      "zone": "zone-the-great-gate"
+    },
+    {
+      "id": "Target_OnWall_13",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_13",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 204.5,
+        "y": 33.8,
+        "z": 281.3
+      },
+      "zone": "zone-barn"
+    },
+    {
+      "id": "Target_OnWall_04",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_04",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 101.4,
+        "y": 39.1,
+        "z": 257.8
+      }
+    },
+    {
+      "id": "Target_OnWall_25",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_25",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 383.1,
+        "y": 26.0,
+        "z": 228.4
+      }
+    },
+    {
+      "id": "Target_OnWall_15",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_15",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 254.5,
+        "y": 24.8,
+        "z": 147.8
+      },
+      "zone": "zone-the-mesas"
+    },
+    {
+      "id": "Target_OnWall_18",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_18",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 197.3,
+        "y": 28.7,
+        "z": 3.5
+      }
+    },
+    {
+      "id": "Target_OnWall_08",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_08",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 21.6,
+        "y": 47.9,
+        "z": 115.8
+      }
+    },
+    {
+      "id": "Target_OnWall_06",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall_06",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 39.1,
+        "y": 37.7,
+        "z": 131.6
+      },
+      "zone": "zone-terraced-hills"
+    },
+    {
+      "id": "Target_OnWall",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_OnWall",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 213.3,
+        "y": 48.3,
+        "z": 290.6
+      }
+    },
+    {
+      "id": "target-8",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_08",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 152.5,
+        "y": 18.8,
+        "z": 47.6
+      }
+    },
+    {
+      "id": "the-mesas-target-7",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_07",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 222.6,
+        "y": 29.2,
+        "z": 127.8
+      },
+      "zone": "zone-the-mesas"
+    },
+    {
+      "id": "the-great-gate-target-19",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_19",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 463.6,
+        "y": 31.6,
+        "z": 279.4
+      },
+      "zone": "zone-the-great-gate"
+    },
+    {
+      "id": "target-12",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_12",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 426.3,
+        "y": 27.6,
+        "z": 262.2
+      }
+    },
+    {
+      "id": "target-9",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_09",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 431.5,
+        "y": 28.4,
+        "z": 170.8
+      }
+    },
+    {
+      "id": "the-great-gate-target-22",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_22",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 463.0,
+        "y": 32.1,
+        "z": 156.7
+      },
+      "zone": "zone-the-great-gate"
+    },
+    {
+      "id": "the-maze-target-30",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_30",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 286.8,
+        "y": 32.2,
+        "z": 373.0
+      },
+      "zone": "zone-the-maze"
+    },
+    {
+      "id": "target-18",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_18",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 412.4,
+        "y": 27.9,
+        "z": 215.3
+      }
+    },
+    {
+      "id": "barn-target",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 179.2,
+        "y": 37.8,
+        "z": 247.6
+      },
+      "zone": "zone-barn"
+    },
+    {
+      "id": "the-maze-target-34",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_34",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 279.1,
+        "y": 32.2,
+        "z": 353.8
+      },
+      "zone": "zone-the-maze"
+    },
+    {
+      "id": "the-maze-target-36",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_36",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 242.0,
+        "y": 32.2,
+        "z": 339.9
+      },
+      "zone": "zone-the-maze"
+    },
+    {
+      "id": "target-14",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_14",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 407.6,
+        "y": 17.8,
+        "z": 297.2
+      }
+    },
+    {
+      "id": "target-43",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "surface",
+      "sceneObject": "Target_43",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "coordinates": {
+        "x": 79.6,
+        "y": 17.8,
+        "z": 396.7
+      }
+    },
+    {
+      "id": "collectable-cowboy",
+      "type": "collectable",
+      "name": "Cowboy",
+      "locationImage": "images/collectable-cowboy.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 172.3,
+        "y": 16.9,
+        "z": 51.4
+      }
+    },
+    {
+      "id": "collectable-detective",
+      "type": "collectable",
+      "name": "Detective",
+      "locationImage": "images/collectable-detective.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 270.6,
+        "y": 21.2,
+        "z": 141.4
+      },
+      "zone": "zone-the-mesas"
+    },
+    {
+      "id": "collectable-pirate",
+      "type": "collectable",
+      "name": "Pirate",
+      "locationImage": "images/collectable-pirate.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 320.2,
+        "y": 17.2,
+        "z": 244.1
+      }
+    },
+    {
+      "id": "collectable-wizard",
+      "type": "collectable",
+      "name": "Wizard",
+      "locationImage": "images/collectable-wizard.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 170.7,
+        "y": 24.9,
+        "z": 152.4
+      }
+    },
+    {
+      "id": "collectable-scientist",
+      "type": "collectable",
+      "name": "Scientist",
+      "locationImage": "images/collectable-scientist.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 88.3,
+        "y": 17.3,
+        "z": 228.7
+      },
+      "zone": "zone-terraced-hills"
+    },
+    {
+      "id": "collectable-knight",
+      "type": "collectable",
+      "name": "Knight",
+      "locationImage": "images/collectable-knight.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 291.2,
+        "y": 26.1,
+        "z": 328.4
+      },
+      "zone": "zone-the-maze"
+    },
+    {
+      "id": "collectable-ninja",
+      "type": "collectable",
+      "name": "Ninja",
+      "locationImage": "images/collectable-ninja.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 122.6,
+        "y": 23.7,
+        "z": 299.1
+      },
+      "zone": "zone-the-clearing"
+    },
+    {
+      "id": "collectable-chef",
+      "type": "collectable",
+      "name": "Chef",
+      "locationImage": "images/collectable-chef.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 163.6,
+        "y": 24.3,
+        "z": 264.6
+      },
+      "zone": "zone-barn"
+    },
+    {
+      "id": "collectable-astronaut",
+      "type": "collectable",
+      "name": "Astronaut",
+      "locationImage": "images/collectable-astronaut.jpg",
+      "level": "surface",
+      "coordinates": {
+        "x": 584.3,
+        "y": 30.1,
+        "z": 228.1
+      },
+      "zone": "zone-the-great-gate"
+    },
+    {
+      "id": "terraced-hills-fountain-1",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 101.9,
+        "y": 31.4,
+        "z": 128.3
+      }
+    },
+    {
+      "id": "the-maze-fountain-1",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 227.7,
+        "y": 25.1,
+        "z": 390.5
+      }
+    },
+    {
+      "id": "terraced-hills-fountain-2",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain_02",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 125.5,
+        "y": 17.9,
+        "z": 243.7
+      },
+      "zone": "zone-terraced-hills"
+    },
+    {
+      "id": "the-clearing-fountain",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain_01",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 144.6,
+        "y": 17.9,
+        "z": 262.5
+      },
+      "zone": "zone-the-clearing"
+    },
+    {
+      "id": "the-mesas-fountain-2",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain_01",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 253.4,
+        "y": 18.3,
+        "z": 198.9
+      },
+      "zone": "zone-the-mesas"
+    },
+    {
+      "id": "the-mesas-fountain-1",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 220.5,
+        "y": 30.4,
+        "z": 123.6
+      }
+    },
+    {
+      "id": "the-great-gate-fountain-1",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 490.6,
+        "y": 30.0,
+        "z": 191.0
+      },
+      "zone": "zone-the-great-gate"
+    },
+    {
+      "id": "the-great-gate-fountain-2",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain_02",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 593.1,
+        "y": 30.0,
+        "z": 228.6
+      },
+      "zone": "zone-the-great-gate"
+    },
+    {
+      "id": "the-mesas-fountain-3",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain_01",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 298.7,
+        "y": 25.0,
+        "z": 87.7
+      },
+      "zone": "zone-the-mesas"
+    },
+    {
+      "id": "the-maze-fountain-2",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "surface",
+      "sceneObject": "Fountain_01",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "coordinates": {
+        "x": 257.1,
+        "y": 24.4,
+        "z": 318.8
+      },
+      "zone": "zone-the-maze"
+    },
+    {
+      "id": "the-maze-field-2-propeller-box",
+      "type": "propeller-box",
+      "name": "Propeller box",
+      "level": "surface",
+      "requirement": "Complete The Maze field 2",
+      "note": "Gives a Collector the ability to fly.",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 220.5,
+        "y": 22.1,
+        "z": 270.1
+      }
+    },
+    {
+      "id": "the-mesas-field-2-propeller-box",
+      "type": "propeller-box",
+      "name": "Propeller box",
+      "level": "surface",
+      "requirement": "Complete The Mesas field 2",
+      "note": "Gives a Collector the ability to fly.",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 296.6,
+        "y": 24.7,
+        "z": 81.7
+      }
+    },
+    {
+      "id": "the-mesas-field-6-propeller-box",
+      "type": "propeller-box",
+      "name": "Propeller box",
+      "level": "surface",
+      "requirement": "Complete The Mesas field 6",
+      "note": "Gives a Collector the ability to fly.",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 252.4,
+        "y": 28.6,
+        "z": 146.1
+      }
+    },
+    {
+      "id": "the-great-gate-field-2-propeller-box",
+      "type": "propeller-box",
+      "name": "Propeller box",
+      "level": "surface",
+      "requirement": "Complete The Great Gate field 2",
+      "note": "Gives a Collector the ability to fly.",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 533.4,
+        "y": 30.0,
+        "z": 310.3
+      }
+    },
+    {
+      "id": "coin-pile-1",
+      "type": "coin-pile",
+      "name": "Coin pile",
+      "level": "surface",
+      "coins": 2,
+      "coordinates": {
+        "x": 60.4,
+        "y": 35.2,
+        "z": 250.9
+      }
+    },
+    {
+      "id": "coin-pile-2",
+      "type": "coin-pile",
+      "name": "Coin pile",
+      "level": "surface",
+      "coins": 150,
+      "pickups": 2,
+      "coordinates": {
+        "x": 206.6,
+        "y": 41.3,
+        "z": 171.7
+      }
+    },
+    {
+      "id": "coin-pile-3",
+      "type": "coin-pile",
+      "name": "Coin pile",
+      "level": "surface",
+      "coins": 75,
+      "pickups": 2,
+      "coordinates": {
+        "x": 194.4,
+        "y": 28.3,
+        "z": 195.5
+      }
+    },
+    {
+      "id": "coin-pile-4",
+      "type": "coin-pile",
+      "name": "Coin pile",
+      "level": "surface",
+      "coins": 33,
+      "pickups": 13,
+      "coordinates": {
+        "x": 34.5,
+        "y": 40.7,
+        "z": 129.6
+      }
+    },
+    {
+      "id": "coin-pile-5",
+      "type": "coin-pile",
+      "name": "Coin pile",
+      "level": "surface",
+      "coins": 2,
+      "coordinates": {
+        "x": 61.2,
+        "y": 41.8,
+        "z": 233.4
+      }
+    },
+    {
+      "id": "coin-pile-6",
+      "type": "coin-pile",
+      "name": "Coin pile",
+      "level": "surface",
+      "coins": 2,
+      "coordinates": {
+        "x": 62.4,
+        "y": 35.0,
+        "z": 273.0
+      }
+    },
+    {
+      "id": "the-maze-hauler",
+      "type": "robot",
+      "name": "Hauler",
+      "level": "surface",
+      "robotType": "Hauler",
+      "purchasePrices": [
+        1000,
+        2000,
+        3000
+      ],
+      "note": "Transports boxes to sell points.",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 267.6,
+        "y": 26.6,
+        "z": 346.3
+      }
+    },
+    {
+      "id": "terraced-hills-hauler",
+      "type": "robot",
+      "name": "Hauler",
+      "level": "surface",
+      "robotType": "Hauler",
+      "purchasePrices": [
+        1000,
+        2000,
+        3000
+      ],
+      "note": "Transports boxes to sell points.",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 76.0,
+        "y": 24.7,
+        "z": 188.8
+      }
+    },
+    {
+      "id": "the-clearing-hauler",
+      "type": "robot",
+      "name": "Hauler",
+      "level": "surface",
+      "robotType": "Hauler",
+      "purchasePrices": [
+        1000,
+        2000,
+        3000
+      ],
+      "note": "Transports boxes to sell points.",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 122.5,
+        "y": 23.9,
+        "z": 301.1
+      }
+    },
+    {
+      "id": "the-maze-collector",
+      "type": "robot",
+      "name": "Collector",
+      "level": "surface",
+      "robotType": "Collector",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000,
+        7500
+      ],
+      "note": "Picks up loose carrots and packs full loads into boxes. Starting capacity is 200 carrots.",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 265.1,
+        "y": 26.6,
+        "z": 348.8
+      }
+    },
+    {
+      "id": "the-clearing-collector",
+      "type": "robot",
+      "name": "Collector",
+      "level": "surface",
+      "robotType": "Collector",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000,
+        7500
+      ],
+      "note": "Picks up loose carrots and packs full loads into boxes. Starting capacity is 200 carrots.",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 95.6,
+        "y": 20.0,
+        "z": 272.8
+      }
+    },
+    {
+      "id": "terraced-hills-plucker",
+      "type": "robot",
+      "name": "Plucker",
+      "level": "surface",
+      "robotType": "Plucker",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000
+      ],
+      "note": "Pulls up to 3 carrots per action at the starting upgrade level.",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 105.2,
+        "y": 31.5,
+        "z": 142.7
+      }
+    },
+    {
+      "id": "hidden-pass-collector",
+      "type": "robot",
+      "name": "Collector",
+      "level": "surface",
+      "robotType": "Collector",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000,
+        7500
+      ],
+      "note": "Picks up loose carrots and packs full loads into boxes. Starting capacity is 200 carrots.",
+      "zone": "zone-hidden-pass",
+      "coordinates": {
+        "x": 144.1,
+        "y": 23.4,
+        "z": 171.9
+      }
+    },
+    {
+      "id": "the-great-gate-plucker",
+      "type": "robot",
+      "name": "Plucker",
+      "level": "surface",
+      "robotType": "Plucker",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000
+      ],
+      "note": "Pulls up to 3 carrots per action at the starting upgrade level.",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 578.3,
+        "y": 30.0,
+        "z": 154.6
+      }
+    },
+    {
+      "id": "the-great-gate-collector",
+      "type": "robot",
+      "name": "Collector",
+      "level": "surface",
+      "robotType": "Collector",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000,
+        7500
+      ],
+      "note": "Picks up loose carrots and packs full loads into boxes. Starting capacity is 200 carrots.",
+      "zone": "zone-the-great-gate",
+      "coordinates": {
+        "x": 473.0,
+        "y": 30.0,
+        "z": 216.4
+      }
+    },
+    {
+      "id": "the-clearing-plucker",
+      "type": "robot",
+      "name": "Plucker",
+      "level": "surface",
+      "robotType": "Plucker",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000
+      ],
+      "note": "Pulls up to 3 carrots per action at the starting upgrade level.",
+      "zone": "zone-the-clearing",
+      "coordinates": {
+        "x": 60.7,
+        "y": 20.8,
+        "z": 323.4
+      }
+    },
+    {
+      "id": "terraced-hills-collector",
+      "type": "robot",
+      "name": "Collector",
+      "level": "surface",
+      "robotType": "Collector",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000,
+        7500
+      ],
+      "note": "Picks up loose carrots and packs full loads into boxes. Starting capacity is 200 carrots.",
+      "zone": "zone-terraced-hills",
+      "coordinates": {
+        "x": 127.9,
+        "y": 19.8,
+        "z": 215.2
+      }
+    },
+    {
+      "id": "the-mesas-collector",
+      "type": "robot",
+      "name": "Collector",
+      "level": "surface",
+      "robotType": "Collector",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000,
+        7500
+      ],
+      "note": "Picks up loose carrots and packs full loads into boxes. Starting capacity is 200 carrots.",
+      "zone": "zone-the-mesas",
+      "coordinates": {
+        "x": 252.4,
+        "y": 22.0,
+        "z": 72.4
+      }
+    },
+    {
+      "id": "the-maze-plucker",
+      "type": "robot",
+      "name": "Plucker",
+      "level": "surface",
+      "robotType": "Plucker",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000
+      ],
+      "note": "Pulls up to 3 carrots per action at the starting upgrade level.",
+      "zone": "zone-the-maze",
+      "coordinates": {
+        "x": 269.8,
+        "y": 26.6,
+        "z": 348.8
+      }
+    },
+    {
+      "id": "field-134437",
+      "type": "field",
+      "name": "Field 1",
+      "zone": "zone-cave",
+      "level": "cave",
+      "number": 1,
+      "carrots": 25000,
+      "reward": "+10% Harvest Speed",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 227.0,
+        "z": 244.3
+      }
+    },
+    {
+      "id": "field-134404",
+      "type": "field",
+      "name": "Field 2",
+      "zone": "zone-cave",
+      "level": "cave",
+      "number": 2,
+      "carrots": 15000,
+      "reward": "+5% Movement Speed",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 226.6,
+        "z": 299.7
+      }
+    },
+    {
+      "id": "field-134583",
+      "type": "field",
+      "name": "Field 3",
+      "zone": "zone-cave",
+      "level": "cave",
+      "number": 3,
+      "carrots": 13000,
+      "reward": "Propeller",
+      "mandrakes": 1,
+      "explosives": 1,
+      "coordinates": {
+        "x": 174.6,
+        "z": 239.6
+      }
+    },
+    {
+      "id": "field-134456",
+      "type": "field",
+      "name": "Field 4",
+      "zone": "zone-cave",
+      "level": "cave",
+      "number": 4,
+      "carrots": 10000,
+      "reward": "Propeller",
+      "mandrakes": 0,
+      "explosives": 1,
+      "coordinates": {
+        "x": 175.3,
+        "z": 297.2
+      }
+    },
+    {
+      "id": "field-134497",
+      "type": "field",
+      "name": "Field 5",
+      "zone": "zone-cave",
+      "level": "cave",
+      "number": 5,
+      "carrots": 1800,
+      "reward": "+1% Income",
+      "mandrakes": 0,
+      "explosives": 0,
+      "coordinates": {
+        "x": 187.9,
+        "z": 326.5
+      }
+    },
+    {
+      "id": "chest-16",
+      "type": "chest",
+      "name": "Chest",
+      "level": "cave",
+      "coins": 250,
+      "sceneObject": "Chest_12",
+      "coordinates": {
+        "x": 250.4,
+        "y": -11.2,
+        "z": 213.2
+      }
+    },
+    {
+      "id": "chest-17",
+      "type": "chest",
+      "name": "Chest",
+      "level": "cave",
+      "coins": 300,
+      "sceneObject": "Chest_13",
+      "coordinates": {
+        "x": 189.3,
+        "y": -11.5,
+        "z": 230.9
+      }
+    },
+    {
+      "id": "cave-sell-point-15",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "cave",
+      "sceneObject": "SellPoint_15",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 219.4,
+        "y": -10.9,
+        "z": 249.6
+      }
+    },
+    {
+      "id": "cave-sell-point-17",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "cave",
+      "sceneObject": "SellPoint_17",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 225.1,
+        "y": -10.4,
+        "z": 306.0
+      }
+    },
+    {
+      "id": "cave-sell-point-18",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "cave",
+      "sceneObject": "SellPoint_18",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 172.0,
+        "y": -10.7,
+        "z": 242.1
+      }
+    },
+    {
+      "id": "cave-sell-point-16",
+      "type": "sell-point",
+      "name": "Sell point",
+      "level": "cave",
+      "sceneObject": "SellPoint_16",
+      "cost": "Starts at 1 coin and rises with purchase order",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 172.0,
+        "y": -11.5,
+        "z": 293.9
+      }
+    },
+    {
+      "id": "Target_OnWall_12",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "cave",
+      "sceneObject": "Target_OnWall_12",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 197.6,
+        "y": -4.5,
+        "z": 199.9
+      }
+    },
+    {
+      "id": "Target_OnWall_11",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "cave",
+      "sceneObject": "Target_OnWall_11",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 153.7,
+        "y": -3.5,
+        "z": 294.0
+      }
+    },
+    {
+      "id": "cave-target-5",
+      "type": "grenade-launcher-target",
+      "name": "Target",
+      "level": "cave",
+      "sceneObject": "Target_05",
+      "note": "Break all 25 targets to unlock the Golden Grenade Launcher skin.",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 163.3,
+        "y": -6.6,
+        "z": 199.4
+      }
+    },
+    {
+      "id": "collectable-king",
+      "type": "collectable",
+      "name": "King",
+      "locationImage": "images/collectable-king.jpg",
+      "level": "cave",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 192.0,
+        "y": -11.2,
+        "z": 263.5
+      }
+    },
+    {
+      "id": "cave-fountain-1",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "cave",
+      "sceneObject": "Fountain_01",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 166.3,
+        "y": -12.2,
+        "z": 324.4
+      }
+    },
+    {
+      "id": "cave-fountain-2",
+      "type": "fountain",
+      "name": "Fountain",
+      "level": "cave",
+      "sceneObject": "Fountain",
+      "baseBuffSeconds": 60,
+      "baseCooldownSeconds": 300,
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 211.2,
+        "y": -12.3,
+        "z": 286.7
+      }
+    },
+    {
+      "id": "cave-elevator-lower",
+      "type": "elevator",
+      "name": "Cave elevator",
+      "level": "cave",
+      "stop": "Lower stop",
+      "zone": "zone-cave"
+    },
+    {
+      "id": "cave-field-3-propeller-box",
+      "type": "propeller-box",
+      "name": "Propeller box",
+      "level": "cave",
+      "requirement": "Complete Cave field 3",
+      "note": "Gives a Collector the ability to fly.",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 173.3,
+        "y": -11.2,
+        "z": 267.7
+      }
+    },
+    {
+      "id": "cave-field-4-propeller-box",
+      "type": "propeller-box",
+      "name": "Propeller box",
+      "level": "cave",
+      "requirement": "Complete Cave field 4",
+      "note": "Gives a Collector the ability to fly.",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 154.8,
+        "y": -11.6,
+        "z": 283.6
+      }
+    },
+    {
+      "id": "cave-plucker",
+      "type": "robot",
+      "name": "Plucker",
+      "level": "cave",
+      "robotType": "Plucker",
+      "purchasePrices": [
+        450,
+        1000,
+        2000,
+        3000,
+        5000
+      ],
+      "note": "Pulls up to 3 carrots per action at the starting upgrade level.",
+      "zone": "zone-cave",
+      "coordinates": {
+        "x": 194.6,
+        "y": -12.2,
+        "z": 273.9
+      }
+    },
+    {
+      "id": "barn-ancient-stone-1",
+      "type": "ancient-stone",
+      "name": "Ancient stone 1",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_01",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 176.1,
+        "y": 24.9,
+        "z": 268.7
+      }
+    },
+    {
+      "id": "barn-ancient-stone-2",
+      "type": "ancient-stone",
+      "name": "Ancient stone 2",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_02",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 172.4,
+        "y": 24.9,
+        "z": 267.1
+      }
+    },
+    {
+      "id": "barn-ancient-stone-3",
+      "type": "ancient-stone",
+      "name": "Ancient stone 3",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_03",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 171.1,
+        "y": 24.9,
+        "z": 262.5
+      }
+    },
+    {
+      "id": "barn-ancient-stone-4",
+      "type": "ancient-stone",
+      "name": "Ancient stone 4",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_04",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 173.3,
+        "y": 24.9,
+        "z": 259.1
+      }
+    },
+    {
+      "id": "barn-ancient-stone-5",
+      "type": "ancient-stone",
+      "name": "Ancient stone 5",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_05",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 178.5,
+        "y": 24.9,
+        "z": 258.9
+      }
+    },
+    {
+      "id": "barn-ancient-stone-6",
+      "type": "ancient-stone",
+      "name": "Ancient stone 6",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_06",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 181.0,
+        "y": 24.9,
+        "z": 261.9
+      }
+    },
+    {
+      "id": "barn-ancient-stone-7",
+      "type": "ancient-stone",
+      "name": "Ancient stone 7",
+      "level": "surface",
+      "zone": "zone-barn",
+      "sceneObject": "Stone_07",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all seven ancient stones to open the Barn portal to The Great Gate.",
+      "coordinates": {
+        "x": 180.2,
+        "y": 24.9,
+        "z": 266.6
+      }
+    },
+    {
+      "id": "the-great-gate-chain-anchor-1-1",
+      "type": "chain-anchor",
+      "name": "Chain anchor 1",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_01",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 591.3,
+        "y": 30.1,
+        "z": 299.2
+      },
+      "energyBall": 1
+    },
+    {
+      "id": "the-great-gate-chain-anchor-1-2",
+      "type": "chain-anchor",
+      "name": "Chain anchor 2",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_02",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 611.7,
+        "y": 30.0,
+        "z": 258.8
+      },
+      "energyBall": 1
+    },
+    {
+      "id": "the-great-gate-chain-anchor-1-3",
+      "type": "chain-anchor",
+      "name": "Chain anchor 3",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_03",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 568.9,
+        "y": 31.8,
+        "z": 242.1
+      },
+      "energyBall": 1
+    },
+    {
+      "id": "the-great-gate-chain-anchor-2-1",
+      "type": "chain-anchor",
+      "name": "Chain anchor 1",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_01",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 565.2,
+        "y": 30.7,
+        "z": 302.9
+      },
+      "energyBall": 2
+    },
+    {
+      "id": "the-great-gate-chain-anchor-2-2",
+      "type": "chain-anchor",
+      "name": "Chain anchor 2",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_02",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 539.6,
+        "y": 31.2,
+        "z": 256.6
+      },
+      "energyBall": 2
+    },
+    {
+      "id": "the-great-gate-chain-anchor-2-3",
+      "type": "chain-anchor",
+      "name": "Chain anchor 3",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_03",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 487.6,
+        "y": 30.0,
+        "z": 288.0
+      },
+      "energyBall": 2
+    },
+    {
+      "id": "the-great-gate-chain-anchor-3-1",
+      "type": "chain-anchor",
+      "name": "Chain anchor 1",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_01",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 466.2,
+        "y": 30.7,
+        "z": 268.8
+      },
+      "energyBall": 3
+    },
+    {
+      "id": "the-great-gate-chain-anchor-3-2",
+      "type": "chain-anchor",
+      "name": "Chain anchor 2",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_02",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 518.7,
+        "y": 30.7,
+        "z": 227.0
+      },
+      "energyBall": 3
+    },
+    {
+      "id": "the-great-gate-chain-anchor-3-3",
+      "type": "chain-anchor",
+      "name": "Chain anchor 3",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_03",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 464.2,
+        "y": 29.7,
+        "z": 183.2
+      },
+      "energyBall": 3
+    },
+    {
+      "id": "the-great-gate-chain-anchor-4-1",
+      "type": "chain-anchor",
+      "name": "Chain anchor 1",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_01",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 540.0,
+        "y": 31.2,
+        "z": 204.5
+      },
+      "energyBall": 4
+    },
+    {
+      "id": "the-great-gate-chain-anchor-4-2",
+      "type": "chain-anchor",
+      "name": "Chain anchor 2",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_02",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 556.3,
+        "y": 30.2,
+        "z": 148.7
+      },
+      "energyBall": 4
+    },
+    {
+      "id": "the-great-gate-chain-anchor-4-3",
+      "type": "chain-anchor",
+      "name": "Chain anchor 3",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_03",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 487.1,
+        "y": 32.1,
+        "z": 156.3
+      },
+      "energyBall": 4
+    },
+    {
+      "id": "the-great-gate-chain-anchor-5-1",
+      "type": "chain-anchor",
+      "name": "Chain anchor 1",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_01",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 570.5,
+        "y": 31.0,
+        "z": 212.5
+      },
+      "energyBall": 5
+    },
+    {
+      "id": "the-great-gate-chain-anchor-5-2",
+      "type": "chain-anchor",
+      "name": "Chain anchor 2",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_02",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 615.7,
+        "y": 31.3,
+        "z": 187.7
+      },
+      "energyBall": 5
+    },
+    {
+      "id": "the-great-gate-chain-anchor-5-3",
+      "type": "chain-anchor",
+      "name": "Chain anchor 3",
+      "level": "surface",
+      "zone": "zone-the-great-gate",
+      "sceneObject": "ChainAnchor_03",
+      "cost": "1 Mandrake",
+      "reward": "1 Carrot Soul",
+      "note": "Activate all three anchors in a group to free its energy ball.",
+      "coordinates": {
+        "x": 588.8,
+        "y": 30.1,
+        "z": 163.1
+      },
+      "energyBall": 5
+    },
+    {
+      "id": "excalibur-carrot",
+      "type": "landmark",
+      "name": "Excalibur carrot",
+      "level": "surface",
+      "sceneObject": "GiantCarrotExcalibur",
+      "coins": 500,
+      "coordinates": {
+        "x": 386.1,
+        "y": 19.0,
+        "z": 275.5
+      },
+      "note": "A giant carrot on the rocky islet north of the broken bridge."
+    }
+  ]
+}

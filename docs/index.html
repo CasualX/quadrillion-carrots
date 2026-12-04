@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2a384b" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171f2b" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Explore the fields, rewards, and landmarks of Quadrillion Carrots.">
+<title>Field Map · Quadrillion Carrots</title>
+<link rel="stylesheet" href="./index.css">
+<script defer src="./index.js"></script>
+<script defer src="./alpine.min.js"></script>
+</head>
+<body>
+<main class="app" x-data="mapViewer" @popstate.window="if (ready) restoreRoute()" @storage.window="syncProgress($event)"
+  :class="{ 'has-selection': selected, 'explorer-collapsed': !explorerOpen }">
+  <noscript><p class="notice">Enable JavaScript to explore the map.</p></noscript>
+  <p class="notice" role="status" x-show="!ready && !error" x-cloak>Loading map…</p>
+  <p class="notice" role="alert" x-show="error" x-cloak x-text="error"></p>
+
+  <div class="viewport" x-ref="viewport" tabindex="0" role="region" :aria-label="ready ? levelName + ' map' : 'Interactive map'" aria-describedby="map-instructions"
+    :class="{ 'is-dragging': dragging }"
+    @wheel.prevent="wheelZoom($event)"
+    @pointerdown="startPointer($event)" @pointermove="movePointer($event)"
+    @pointerup="endPointer($event)" @pointercancel="endPointer($event)" @lostpointercapture="endPointer($event)"
+    @pointerleave="hoverId = null" @keydown="mapKeys($event)"></div>
+
+  <div class="map-frame" x-ref="mapFrame" aria-hidden="true"></div>
+
+  <div class="map-ui" x-show="ready" x-cloak>
+    <button class="explorer-toggle reopen-explorer" type="button" x-ref="openExplorer"
+      :hidden="explorerOpen" aria-controls="map-explorer" :aria-expanded="explorerOpen"
+      @click="toggleExplorer()">Explore</button>
+
+    <div class="map-legend" aria-label="Map key">
+      <span><i class="legend-zone"></i> Zone</span>
+      <span><i class="legend-field"></i> Field</span>
+      <span><i class="legend-spawn"></i> Mandrakes</span>
+      <span class="sep" aria-hidden="true"></span>
+      <output aria-label="Zoom level" x-text="Math.round(zoom * 100) + '%'"></output>
+      <span class="hint" id="map-instructions">
+        <span class="desktop-hint">Drag to pan · Scroll to zoom</span>
+        <span class="touch-hint">Drag to pan · Pinch to zoom</span>
+      </span>
+    </div>
+
+    <div class="map-tools" role="group" aria-label="Map zoom">
+      <button type="button" aria-label="Zoom in" title="Zoom in" @click="zoomBy(1.35)" :disabled="zoom >= maxZoom">+</button>
+      <button type="button" aria-label="Zoom out" title="Zoom out" @click="zoomBy(1 / 1.35)" :disabled="zoom <= 1">−</button>
+      <button type="button" class="fit-button" aria-label="Fit map" title="Fit map" @click="fit()">Fit</button>
+    </div>
+  </div>
+
+  <section class="panel browse" id="map-explorer" aria-label="Map explorer" x-show="ready" :inert="!explorerOpen || null" x-cloak>
+    <div class="browse-head">
+      <p class="game-name">Quadrillion Carrots</p>
+      <div class="browse-title">
+        <h1>Field map</h1>
+        <button class="explorer-toggle" type="button" x-ref="hideExplorer" aria-label="Hide map explorer"
+          aria-controls="map-explorer" :aria-expanded="explorerOpen" @click="toggleExplorer()">Hide</button>
+      </div>
+      <label for="search" class="sr-only">Search features</label>
+      <input id="search" class="search" x-ref="search" type="search" placeholder="Search zones, fields, rewards" x-model="query">
+      <div class="chips" role="group" aria-label="Feature type">
+        <template x-for="[type, labels] in Object.entries(types)" :key="type">
+          <button type="button" :aria-pressed="categories.includes(type)" @click="toggleCategory(type)"
+            x-text="type === 'propeller-box' ? 'Propellers' : labels[1]"></button>
+        </template>
+      </div>
+      <div class="progress-controls">
+        <label for="progress-filter" class="sr-only">Completion status</label>
+        <select id="progress-filter" x-ref="progressFilter" x-model="progressFilter">
+          <option value="all">Any status</option>
+          <option value="remaining">Remaining</option>
+          <option value="done">Done</option>
+        </select>
+        <span class="progress-count" role="status" title="Across both map levels">
+          <span x-text="progressSummary"></span><span class="sr-only"> across both map levels</span>
+        </span>
+        <button type="button" class="text-button clear-done" :disabled="!hasDone" @click="clearDone()">Clear</button>
+      </div>
+    </div>
+    <p class="totals">
+      <span><strong x-text="format(allFields.length)"></strong> fields</span>
+      <span><strong x-text="format(totalCarrots)"></strong> carrots</span>
+    </p>
+    <div class="results-heading">
+      <h2 x-text="levelName + ' features'"></h2>
+      <span role="status" x-text="results.length + (results.length === 1 ? ' result' : ' results')"></span>
+    </div>
+    <ul class="result-list search-results" x-show="results.length" x-ref="results">
+      <template x-for="item in results" :key="item.id">
+        <li class="result-row" :class="{ 'is-hovered': hoverId === item.id }"
+          @pointerenter="hoverId = item.id" @pointerleave="hoverId = null">
+          <label class="done-control" title="Done">
+            <input type="checkbox" class="sr-only" :checked="isDone(item.id)" @change="setDone(item.id, $event)"
+              :aria-label="['Done: ' + item.name, resultContext(item)].filter(Boolean).join(' · ')">
+            <span class="done-box" aria-hidden="true"></span>
+          </label>
+          <a :href="featureHref(item)" @click="followLink($event, featureHref(item), 'list')"
+            :aria-current="selectedId === item.id ? 'page' : null">
+            <span>
+              <strong x-text="item.name"></strong>
+              <small x-show="resultContext(item)" x-text="resultContext(item)"></small>
+            </span>
+            <span class="result-arrow" aria-hidden="true">›</span>
+          </a>
+        </li>
+      </template>
+    </ul>
+    <p class="empty-state" x-show="!results.length">No features match on this level.
+      <button type="button" class="text-button" @click="clearFilters()">Clear filters</button>
+    </p>
+  </section>
+
+  <section class="panel inspector" x-show="ready && selected" x-cloak x-ref="inspector" aria-label="Feature details"
+    @keydown.escape.stop="closeDetails()">
+    <template x-if="selected">
+      <div>
+        <header class="inspector-header">
+          <div>
+            <p class="feature-path" x-show="selected.zone || selected.type !== 'zone'">
+              <template x-if="selected.zone">
+                <a class="text-button" :href="featureHref(byId[selected.zone])"
+                  @click="followLink($event, featureHref(byId[selected.zone]), 'related')" x-text="byId[selected.zone].name"></a>
+              </template>
+              <span x-show="selected.zone && selected.type !== 'field'" aria-hidden="true"> / </span>
+              <span x-show="selected.type !== 'field'" x-text="types[selected.type][0]"></span>
+            </p>
+            <h2 tabindex="-1" data-detail-title x-text="selected.name"></h2>
+          </div>
+          <div class="inspector-actions">
+            <label class="done-control detail-done" title="Done">
+              <input type="checkbox" class="sr-only" aria-label="Done" :checked="isDone(selected.id)" @change="setDone(selected.id, $event)">
+              <span class="done-box" aria-hidden="true"></span>
+            </label>
+            <button type="button" class="close-button" aria-label="Close details" title="Close details" @click="closeDetails()">×</button>
+          </div>
+        </header>
+
+        <dl class="facts" x-show="detailFacts.length">
+          <template x-for="[label, value] in detailFacts" :key="label">
+            <div :class="{
+              'highlight-fact': selected.type === 'field' && label === 'Reward',
+              'full-width-fact': label === 'Purchase prices (coins)'
+            }">
+              <dt x-text="label"></dt>
+              <dd x-text="value"></dd>
+            </div>
+          </template>
+        </dl>
+        <p class="feature-note" x-show="selected.note" x-text="selected.note"></p>
+        <template x-if="selected.locationImage">
+          <img class="location-thumbnail" :src="selected.locationImage"
+            :alt="'In-game view of the ' + selected.name + ' collectable’s location'"
+            width="480" height="270">
+        </template>
+
+        <div x-show="selectedFields.length">
+          <h3 class="field-list-title">Fields in this zone</h3>
+          <ul class="result-list field-list">
+            <template x-for="field in selectedFields" :key="field.id">
+              <li @pointerenter="hoverId = field.id" @pointerleave="hoverId = null">
+                <a :href="featureHref(field)" @click="followLink($event, featureHref(field), 'related')">
+                  <span><strong x-text="field.name"></strong><small x-text="field.reward"></small></span>
+                  <span class="carrot-count" x-text="format(field.carrots)" :aria-label="format(field.carrots) + ' carrots'"></span>
+                </a>
+              </li>
+            </template>
+          </ul>
+        </div>
+      </div>
+    </template>
+  </section>
+  <p class="notice progress-notice" role="status" x-show="progressUnavailable" x-cloak>Progress is temporary in this browser.</p>
+</main>
+</body>
+</html>
